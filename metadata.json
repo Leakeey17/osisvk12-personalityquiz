@@ -1,0 +1,6 @@
+{
+  "name": "Tes Kepribadian Calon Pengurus OSIS Viens Kenrich Generasi 12",
+  "description": "Sistem penilaian kepribadian interaktif calon pengurus OSIS Viens Kenrich Generasi 12 SMA Santa Maria 3 berbasis skenario harian sekolah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
